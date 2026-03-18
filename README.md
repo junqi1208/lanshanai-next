@@ -1,36 +1,35 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# front-next
 
-## Getting Started
+`front-web` 的 Next.js App Router 迁移版本（SSR 入口 + 客户端交互）。
 
-First, run the development server:
+## 启动方式
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+默认访问：
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+- `http://localhost:5173/chat`
+- `http://localhost:5173/share/:token`
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 联调后端
 
-## Learn More
+`next.config.mjs` 已将 `/api/*` rewrite 到后端（默认 `http://localhost:3000/api/*`），请先启动后端服务。
 
-To learn more about Next.js, take a look at the following resources:
+可通过环境变量覆盖后端地址：
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+```bash
+NEXT_PUBLIC_API_ORIGIN=http://localhost:3000
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## 资源说明
 
-## Deploy on Vercel
+当前 `public/images` 中的 `logo-256.svg`、`bot-256.svg`、`shan1~shan8.svg` 为占位图（用于保证迁移可运行）。
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+如果你有原始素材，直接替换为同名路径即可：
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- `public/images/logo-256.*`
+- `public/images/bot-256.*`
+- `public/images/shan1.*` ~ `public/images/shan8.*`

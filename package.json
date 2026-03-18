@@ -3,18 +3,27 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "next dev",
+    "dev": "next dev -p 5173",
     "build": "next build",
-    "start": "next start",
-    "lint": "eslint"
+    "start": "next start -p 5173",
+    "lint": "next lint"
   },
   "dependencies": {
-    "next": "16.1.7",
-    "react": "19.2.3",
-    "react-dom": "19.2.3"
+    "@ant-design/icons": "^6.1.0",
+    "@ant-design/x": "^2.4.0",
+    "@ant-design/x-markdown": "^2.4.0",
+    "antd": "^6.3.3",
+    "axios": "^1.13.6",
+    "copy-to-clipboard": "^3.3.3",
+    "next": "^13.5.11",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-easy-crop": "^5.5.6",
+    "sass": "^1.98.0",
+    "zustand": "^5.0.12"
   },
   "devDependencies": {
-    "eslint": "^9",
-    "eslint-config-next": "16.1.7"
+    "eslint": "^8.57.1",
+    "eslint-config-next": "^13.5.11"
   }
 }
